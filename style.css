@@ -1,0 +1,221 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus-Jakarta-San",sans-serif;
+}
+body{
+    background-color: #FFFEFA;
+}
+#hero{
+    /* margin: ; */
+    margin-bottom: 150px;
+    /* padding: ; */
+    padding-top: 10px;
+
+    background: url("../Document/Hero-bg.png");
+    background-size: 500px;
+}
+/* common */
+.container{
+    width: 87.5%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#hero-container{
+    display: flex;
+    width: 87.5%;
+    align-items: end;
+    justify-content: space-between; /*2 side a content gulake sorai debe*/
+    gap: 40px;
+    /* background: yellow; */
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+}
+#hero-content{
+    padding-bottom: 100px;
+}
+#hero-content h1{
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+#hero-content span{
+    color: blueviolet;
+}
+#hero-content p{
+     font-size: 18px;
+     color: darkgray;
+     font-weight: 400;
+     line-height: 26px;
+     margin-bottom: 30px;
+}
+/* common class */
+.btn{
+    background-color: blueviolet;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    /* box-shadow: 0 11px 33px 0 #7a786e; */
+    cursor: pointer;
+    margin-right: 20px;
+    transition: all 0.80s;
+}
+.white_btn{
+    background-color: rgb(255, 255, 255);
+    padding: 14px 32px;
+    border-color: rgb(156, 14, 238);
+    border: 2px solid;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    color: rgb(119, 8, 237);
+    /* box-shadow: 0 11px 33px 0 #7a786e; */
+    cursor: pointer;
+    transition: all 0.80s;
+}
+#hero-image img{
+    width: 500px;
+     vertical-align: middle; 
+}
+#skill{
+    margin-bottom: 150px;
+}
+.heading{
+    margin-bottom: 60px;
+    text-align: center;
+}
+.heading h5{
+    /* font-size: 24px; */
+    text-transform: uppercase;
+    letter-spacing: 30%;
+    color: blueviolet;
+    margin-bottom: 20px;
+}
+.heading h2{
+    font-size: 44px;
+
+}
+#card-box{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 30px;
+    
+}
+.card{
+    background-color: #FFFEFA;
+    /* border: 1px solid #e3031d; */
+    padding: 40px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 16px;
+    transition: all 0.30s;
+
+}
+.card img{
+    margin-bottom: 10px;
+}
+.card h3{
+    font-size: 20px;
+    font-weight: bolder;
+    margin-bottom: 5px;
+}
+.card p{
+    font-size: 15px;
+    color: #7a786e;
+    margin-bottom: 14px;
+}
+.card a{
+    color: black;
+    font-weight: bold;
+}
+#project{
+    margin-bottom: 160px;
+}
+.project_card{
+    padding: 48px;
+    background-color: #FFFEFA;
+    border: 1px solid rgb(155, 5, 255);
+    border-radius: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 60px;
+    transition: all 0.30s;
+}
+.project_image img{
+    height: 300px;
+    width:400px;
+    border-radius: 20px;
+}
+.project_content h3{
+    font-size: 30px;
+}
+
+.project_content p{
+    color: #bdbaba;
+}
+.project_content *{
+    margin-bottom: 20px;
+}
+.project_card:hover{
+  box-shadow: 0 10px 25px rgba(10, 10, 10, 0.95);
+}
+#experiance{
+    margin-bottom: 150px;
+
+}
+.company_card{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    
+}
+.brands{
+    padding: 40px;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 15px;
+    transition: all 0.3s;
+    
+}
+.brands:hover{
+     box-shadow: 0 10px 25px rgba(10, 10, 10, 0.95);
+}
+.btn_container{
+    text-align: center;
+    padding: 60px 0;
+}
+.btn:hover{
+     /* box-shadow: 0 11px 33px 0 #7a786e; */
+      box-shadow: 0 10px 25px rgba(10, 10, 10, 0.95);
+    background: rgba(255, 254, 254, 0.991);
+    color: blueviolet;
+     
+}
+.white_btn:hover{
+     /* box-shadow: 0 11px 33px 0 #7a786e; */
+     box-shadow: 0 10px 25px rgba(10, 10, 10, 0.95);
+    background: rgba(88, 2, 227, 0.991);
+    color: white;
+    border: none;
+}
+
+.card:hover{
+    box-shadow: 0 10px 25px rgba(10, 10, 10, 0.95);
+}
+.last_text{
+    color: #7a786e;
+    font-size:12px ;
+}
+.bottom{
+    display: flex;
+    justify-content: space-between;
+
+}
